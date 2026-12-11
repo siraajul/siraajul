@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-hero.svg" alt="Sirajul Islam — SQA Engineer and Product Builder. Thoughtful products. Tested workflows." width="100%" />
+  <img src="assets/profile-hero.svg" alt="Sirajul Islam — AI-Native Product Engineer. Thoughtful products. Tested workflows." width="100%" />
 </p>
 
 <p align="center">
