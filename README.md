@@ -9,13 +9,15 @@
   <a href="#selected-work">Explore my work ↓</a>
 </p>
 
-I'm an **SQA engineer and product builder based in Dhaka, Bangladesh**. My work spans browser automation, API and performance testing, and web, mobile, and desktop applications.
+I'm an **AI-native product engineer in Dhaka, Bangladesh**. I take web and mobile products from idea to real customers: e-commerce, POS and SaaS. I build with AI coding agents under written specs, ship LLM features (Gemini structured output in Daur; a tool-calling sales agent with vision and pgvector search in Jobab), and verify everything with automated tests. My QA background is why it doesn't break.
 
 I care about the details that decide whether software feels dependable: clear interfaces, useful error messages, correct calculations, permissions, and what happens when a connection drops. I enjoy building the product and investigating how it behaves under real use.
 
 ## Selected work
 
 A selection of public projects across quality engineering and product development. The repositories include their setup, scope, and supporting material.
+
+At GeekSSort (Jun–Dec 2026): 2,400+ commits and 360+ merged pull requests across 30+ product repositories.
 
 <table>
   <tr>
